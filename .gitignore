@@ -1,0 +1,22 @@
+# Cadence temporary files
+*.tmp
+*.bak
+*.swp
+*.log
+*.cmd
+
+# Innovus databases
+*.enc
+*.enc.dat
+
+# Simulation temporary files
+*.fsdb
+*.wlf
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor temporary files
+*~
